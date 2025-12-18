@@ -1,0 +1,6 @@
+assessment_id,assessment_name,description,skills
+A1,Cognitive Ability Test,Measures logical reasoning and problem-solving abilities,logical reasoning;problem solving
+A2,Personality Questionnaire,Assesses personality traits relevant to workplace performance,teamwork;leadership;adaptability
+A3,Python Coding Test,Evaluates Python programming and algorithmic problem-solving skills,python;coding;algorithms
+A4,Data Science Test,Tests knowledge of machine learning statistics and data analysis,machine learning;statistics;python
+A5,Communication Skills Test,Evaluates written and verbal communication abilities,communication;grammar;writing
